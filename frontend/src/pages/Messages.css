@@ -1,0 +1,109 @@
+/* DM Sayfası Genel Arka Planı */
+.dm-page-wrapper {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding-bottom: 80px; 
+}
+
+
+.dm-glass-layout {
+    display: flex;
+    width: 95%;
+    max-width: 935px;
+    height: 80vh;
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 30px;
+    box-shadow: 0 20px 50px rgba(108, 99, 255, 0.1);
+    overflow: hidden;
+}
+
+
+.dm-sidebar-glass {
+    width: 350px;
+    border-right: 1px solid rgba(108, 99, 255, 0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+.inbox-header {
+    padding: 25px;
+    font-weight: 800;
+    font-size: 18px;
+    text-align: center;
+    color: #2d3436;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.inbox-user-item {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.inbox-user-item:hover {
+    background: rgba(108, 99, 255, 0.05);
+}
+
+.inbox-user-item.active {
+    background: rgba(108, 99, 255, 0.1);
+    border-left: 4px solid #6c63ff;
+}
+
+
+.message-bubble {
+    max-width: 70%;
+    padding: 12px 18px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+    font-size: 14px;
+    line-height: 1.4;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+}
+
+
+.msg-sent {
+    align-self: flex-end;
+    background: linear-gradient(135deg, #6c63ff, #8e54e9);
+    color: white;
+    border-bottom-right-radius: 4px;
+}
+
+
+.msg-received {
+    align-self: flex-start;
+    background: white;
+    color: #2d3436;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    border-bottom-left-radius: 4px;
+}
+
+.chat-input-wrapper {
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.4);
+    border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.modern-chat-input {
+    display: flex;
+    align-items: center;
+    background: white;
+    padding: 8px 20px;
+    border-radius: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.modern-chat-input input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 10px;
+    font-size: 14px;
+}

@@ -1,0 +1,16 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+
+# Uploads (istersen)
+static/uploads/
